@@ -1,0 +1,10 @@
+### POST
+curl --request POST \
+  --url https://dev-83gwie440uvnyuuj.us.auth0.com/oauth/token \
+  --header 'content-type: application/json' \
+  --data '{
+    "client_id":"mWPeQwblfbut5yBl9cwWWoyaUDVdXFNM",
+    "client_secret":"KWXsxqKxMSG_ObYMDEPJXx4RnNP6JMzzu_-Q07NKdmyl_4C_Ur0JGdrAk8_-sXCq",
+    "audience":"https://comed-api/",
+    "grant_type":"client_credentials"
+  }'
