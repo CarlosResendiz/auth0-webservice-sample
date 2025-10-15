@@ -1,13 +1,17 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Usuario\\source\\repos\\MiServicioAsmx\\",
+  "WorkspaceRootPath": "C:\\CarlosResendiz\\auth0-webservice-sample\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E4D7042E-30B7-44DB-8B76-9D21F0C67696}|MiServicioAsmx.csproj|c:\\users\\usuario\\source\\repos\\miservicioasmx\\exampleservice.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E4D7042E-30B7-44DB-8B76-9D21F0C67696}|MiServicioAsmx.csproj|c:\\carlosresendiz\\auth0-webservice-sample\\ejemploconsumeservicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4D7042E-30B7-44DB-8B76-9D21F0C67696}|MiServicioAsmx.csproj|solutionrelative:ejemploconsumeservicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4D7042E-30B7-44DB-8B76-9D21F0C67696}|MiServicioAsmx.csproj|c:\\carlosresendiz\\auth0-webservice-sample\\exampleservice.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E4D7042E-30B7-44DB-8B76-9D21F0C67696}|MiServicioAsmx.csproj|solutionrelative:exampleservice.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4D7042E-30B7-44DB-8B76-9D21F0C67696}|MiServicioAsmx.csproj|c:\\users\\usuario\\source\\repos\\miservicioasmx\\jwtvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E4D7042E-30B7-44DB-8B76-9D21F0C67696}|MiServicioAsmx.csproj|C:\\CarlosResendiz\\auth0-webservice-sample\\jwtvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E4D7042E-30B7-44DB-8B76-9D21F0C67696}|MiServicioAsmx.csproj|solutionrelative:jwtvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -21,30 +25,57 @@
           "SelectedChildIndex": 1,
           "Children": [
             {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "EjemploConsumeServiceController.cs",
+              "DocumentMoniker": "C:\\CarlosResendiz\\auth0-webservice-sample\\EjemploConsumeServiceController.cs",
+              "RelativeDocumentMoniker": "EjemploConsumeServiceController.cs",
+              "ToolTip": "C:\\CarlosResendiz\\auth0-webservice-sample\\EjemploConsumeServiceController.cs",
+              "RelativeToolTip": "EjemploConsumeServiceController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAACcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T22:53:08.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "JwtValidator.cs",
-              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\MiServicioAsmx\\JwtValidator.cs",
+              "DocumentMoniker": "C:\\CarlosResendiz\\auth0-webservice-sample\\JwtValidator.cs",
               "RelativeDocumentMoniker": "JwtValidator.cs",
-              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\MiServicioAsmx\\JwtValidator.cs",
+              "ToolTip": "C:\\CarlosResendiz\\auth0-webservice-sample\\JwtValidator.cs",
               "RelativeToolTip": "JwtValidator.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBgAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-19T22:30:07.315Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "exampleService.asmx.cs",
-              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\MiServicioAsmx\\exampleService.asmx.cs",
+              "DocumentMoniker": "C:\\CarlosResendiz\\auth0-webservice-sample\\exampleService.asmx.cs",
               "RelativeDocumentMoniker": "exampleService.asmx.cs",
-              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\MiServicioAsmx\\exampleService.asmx.cs",
+              "ToolTip": "C:\\CarlosResendiz\\auth0-webservice-sample\\exampleService.asmx.cs",
               "RelativeToolTip": "exampleService.asmx.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBMAAAA7AAAAAAAAAA==",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwB8AAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-19T19:16:48.273Z",
               "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 150,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             }
           ]
         }

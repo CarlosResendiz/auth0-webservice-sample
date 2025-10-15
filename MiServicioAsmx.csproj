@@ -131,6 +131,7 @@
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="EjemploConsumeServiceController.cs" />
     <Compile Include="exampleService.asmx.cs">
       <DependentUpon>exampleService.asmx</DependentUpon>
       <SubType>Component</SubType>
